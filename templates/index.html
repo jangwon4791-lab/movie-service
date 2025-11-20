@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="text-center my-5">
+    <h1 class="mb-4">Find Movies You'll Love</h1>
+    <p class="mb-4 text-secondary">
+      Search by <strong>title</strong> or <strong>genre</strong> (e.g. "Horror", "Action", "Romance")
+    </p>
+    <form action="{{ url_for('search') }}" method="get" class="d-flex justify-content-center">
+      <input
+        type="text"
+        name="q"
+        class="form-control w-50 me-2"
+        placeholder="Type a movie title or genre..."
+        required
+      >
+      <button class="btn btn-danger" type="submit">Search</button>
+    </form>
+  </div>
+{% endblock %}
